@@ -1,0 +1,11 @@
+{
+  "name": "user_crud",
+  "version": "1.0.0",
+  "description": "api services for users",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm test"
+  },
+  "author": "siva",
+  "license": "ISC"
+}
